@@ -1,0 +1,60 @@
+[
+  {
+    "id": 1,
+    "name": "Azizbek Karimov",
+    "email": "azizbek.karimov@example.com",
+    "password": "$2b$10$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjPGga31lW"
+  },
+  {
+    "id": 2,
+    "name": "Malika Tursunova",
+    "email": "malika.tursunova@example.com",
+    "password": "$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi"
+  },
+  {
+    "id": 3,
+    "name": "Jasur Rakhimov",
+    "email": "jasur.rakhimov@example.com",
+    "password": "$2b$10$K7L1OJ45/4Y2nIvhRVpCe.FSmhDdWoXehVzJptJ/op0lSsvqNu/1u"
+  },
+  {
+    "id": 4,
+    "name": "Nilufar Alieva",
+    "email": "nilufar.alieva@example.com",
+    "password": "$2b$10$vI8aWBnW3fID.ZQ4/zo1G.q1lRps.9cGLcZEiGDMVr5yUP1KUOYTa"
+  },
+  {
+    "id": 5,
+    "name": "Bobur Kadirov",
+    "email": "bobur.kadirov@example.com",
+    "password": "$2b$10$TKh8H1.PfQx37YgCzwiKb.KjNyWgaHb9cbcoQgdIVFlYg7B77UdFm"
+  },
+  {
+    "id": 6,
+    "fullName": "Dilnoza Rahimova",
+    "phone": "+998901234567",
+    "email": "dilnoza@gmail.com",
+    "password": "$2b$10$qXzCza2JQfXVhkFdB3E5K.kRxrRlA0ugWWheS.N1ZCSh2YeqOuT4.",
+    "createdAt": "2026-12-03T13:34:50.003Z",
+    "updatedAt": "2026-12-03T13:34:50.003Z"
+  },
+  {
+    "id": 7,
+    "firstName": "Madina",
+    "lastName": "Rustamova",
+    "phone": "+998939876543",
+    "email": "Madina.Rustamova@example.com",
+    "password": "$2b$10$lYHxi3RdKm4v9t29OBZV3ukQt83v6iADK3uzXljMQUEp8TMXPeaQC",
+    "createdAt": "2026-12-03T13:39:33.551Z",
+    "updatedAt": "2026-12-03T13:39:33.551Z"
+  },
+  {
+    "name": "Madina",
+    "phone": "+9989398768943",
+    "email": "madina.rustamovads@example.com",
+    "password": "$2b$10$p/dR7LlRBoFJ3Uun/f8dke9v7ZNooEptNFA9ik1QH3xYk/MFdtqPO",
+    "id": 8,
+    "createdAt": "2026-12-03T13:53:29.779Z",
+    "updatedAt": "2026-12-03T13:53:29.779Z"
+  }
+]

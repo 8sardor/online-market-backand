@@ -1,0 +1,232 @@
+[
+  {
+    "category": "Elektronika",
+    "category_url": "https://uzum.uz/uz/category/elektronika-10020",
+    "products": [
+      {
+        "id": 101,
+        "name": "Smartfon Samsung Galaxy A15 (6/128 GB)",
+        "price_uzs": 2199000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/elektronika-10020"
+      },
+      {
+        "id": 102,
+        "name": "Simsiz quloqchinlar Xiaomi Redmi Buds 5",
+        "price_uzs": 399000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/elektronika-10020"
+      },
+      {
+        "id": 103,
+        "name": "Aqlli soat Apple Watch SE 2 (40 mm)",
+        "price_uzs": 3450000,
+        "rating": 5.0,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/elektronika-10020"
+      },
+      {
+        "id": 104,
+        "name": "Tashqi akkumulyator Power Bank Baseus 20000 mA·soat (22.5W)",
+        "price_uzs": 329000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/elektronika-10020"
+      },
+      {
+        "id": 105,
+        "name": "Wi-Fi router TP-Link Archer C64 (AC1200)",
+        "price_uzs": 385000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/elektronika-10020"
+      }
+    ]
+  },
+  {
+    "category": "Maishiy texnika",
+    "category_url": "https://uzum.uz/uz/category/maishiy-texnika-10004",
+    "products": [
+      {
+        "id": 201,
+        "name": "Kombinatsiyalangan gaz plitasi Magna FS66BM01B (3 gaz + 1 elektro)",
+        "price_uzs": 1699000,
+        "rating": 4.7,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/maishiy-texnika-10004"
+      },
+      {
+        "id": 202,
+        "name": "Changyutgich Artel VCB 0316 (1600 Vt)",
+        "price_uzs": 849000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/maishiy-texnika-10004"
+      },
+      {
+        "id": 203,
+        "name": "Mikroto'lqinli pech Shivaki 20MX66 (20 litr)",
+        "price_uzs": 920000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/maishiy-texnika-10004"
+      },
+      {
+        "id": 204,
+        "name": "Elektr choynak Bosch TWK 3A013 (1.7 litr, 2400 Vt)",
+        "price_uzs": 465000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/maishiy-texnika-10004"
+      },
+      {
+        "id": 205,
+        "name": "Bug'li dazmol Philips DST3030/70 (2400 Vt)",
+        "price_uzs": 549000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/maishiy-texnika-10004"
+      }
+    ]
+  },
+  {
+    "category": "Kiyim-kechak",
+    "category_url": "https://uzum.uz/uz/category/kiyim-10014",
+    "products": [
+      {
+        "id": 301,
+        "name": "Erkaklar klassik paxtali futbolkasi (100% paxta, oversize)",
+        "price_uzs": 79000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/kiyim-10014"
+      },
+      {
+        "id": 302,
+        "name": "Ayollar qishki issiq kurtkasi (suv o'tkazmaydigan)",
+        "price_uzs": 349000,
+        "rating": 4.7,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/kiyim-10014"
+      },
+      {
+        "id": 303,
+        "name": "Uniseks sport kostyumi (xudi va shim, futer 3 ipli)",
+        "price_uzs": 259000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/kiyim-10014"
+      },
+      {
+        "id": 304,
+        "name": "Erkaklar jinsi shimi (to'g'ri bichimli, to'q ko'k)",
+        "price_uzs": 189000,
+        "rating": 4.7,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/kiyim-10014"
+      },
+      {
+        "id": 305,
+        "name": "Bolalar issiq sviteri (jun aralashmali)",
+        "price_uzs": 115000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/kiyim-10014"
+      }
+    ]
+  },
+  {
+    "category": "Uy-ro'zg'or buyumlari",
+    "category_url": "https://uzum.uz/uz/category/uyrozgor-buyumlari-10018",
+    "products": [
+      {
+        "id": 401,
+        "name": "Yopishmaydigan qoplamali qozon-tova to'plami (Granit, 5 qismli)",
+        "price_uzs": 589000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/uyrozgor-buyumlari-10018"
+      },
+      {
+        "id": 402,
+        "name": "Avtomatik siqish tizimli pol artgich (shvabra + chelak)",
+        "price_uzs": 129000,
+        "rating": 4.7,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/uyrozgor-buyumlari-10018"
+      },
+      {
+        "id": 403,
+        "name": "Ikki kishilik choyshablar to'plami (100% byaz paxta)",
+        "price_uzs": 195000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/uyrozgor-buyumlari-10018"
+      },
+      {
+        "id": 404,
+        "name": "Oshxona pichoqlari to'plami (zanglamaydigan po'lat, 6 dona)",
+        "price_uzs": 145000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/uyrozgor-buyumlari-10018"
+      },
+      {
+        "id": 405,
+        "name": "Kiyim quritgich yig'ma (metall, 18 metr ishchi yuza)",
+        "price_uzs": 169000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz/category/uyrozgor-buyumlari-10018"
+      }
+    ]
+  },
+  {
+    "category": "Avtotovarlar va asboblar",
+    "category_url": "https://uzum.uz/uz",
+    "products": [
+      {
+        "id": 501,
+        "name": "Yuqori bosimli avtomobil yuvish moslamasi KARCHER M5",
+        "price_uzs": 449990,
+        "rating": 4.6,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz"
+      },
+      {
+        "id": 502,
+        "name": "Dvigatel tozalovchi vosita Axma Avtoproseries (600 g)",
+        "price_uzs": 29000,
+        "rating": 4.8,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz"
+      },
+      {
+        "id": 503,
+        "name": "Avtomobil kompressori (raqamli displeyli, 12V)",
+        "price_uzs": 215000,
+        "rating": 4.7,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz"
+      },
+      {
+        "id": 504,
+        "name": "Avtomobil uchun asboblar to'plami (82 qismli chamadonda)",
+        "price_uzs": 490000,
+        "rating": 4.9,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz"
+      },
+      {
+        "id": 505,
+        "name": "Avtomobil changyutgichi (simsiz, kuchli tortish quvvatli)",
+        "price_uzs": 139000,
+        "rating": 4.6,
+        "marketplace": "Uzum Market",
+        "url": "https://uzum.uz/uz"
+      }
+    ]
+  }
+]
